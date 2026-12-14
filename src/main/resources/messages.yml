@@ -75,21 +75,21 @@ rarities:
   LEGENDARY: Легендарная
 
 rewards-names:
-  coins-small: Мешочек на 2 500 монет
+  coins-small: Мешочек на 250 монет
   diamond-pouch: 12 Алмазов
   golden-apples: 8 Золотых яблок
-  xp-bundle: 32 Пузырька опыта и 1 000 монет
-  coins-medium: Казна на 7 500 монет
+  xp-bundle: 32 Пузырька опыта и 100 монет
+  coins-medium: Казна на 750 монет
   emerald-stash: 6 Изумрудных блоков
-  netherite-scraps: 4 Незеритовых лома и 2 500 монет
-  totem-gift: Тотем бессмертия и 5 000 монет
-  milestone-treasury: 25 000 монет и 4 Алмазных блока
-  milestone-netherite: 2 Незеритовых слитка, 16 Золотых яблок и 10 000 монет
-  milestone-shulker: Шалкеровый ящик, Тотем бессмертия и 15 000 монет
-  milestone-enchanted-apple: 2 Зачарованных золотых яблока и 20 000 монет
-  finale-grand-chest: Маяк, 4 Незеритовых слитка, 3 Чар. яблока и 100 000 монет
-  finale-elytra-kit: Элитры, 64 Фейерверка, 2 Тотема и 75 000 монет
-  finale-royal-fortune: Незеритовый блок, 4 Чар. яблока и 200 000 монет
+  netherite-scraps: 4 Незеритовых лома и 250 монет
+  totem-gift: Тотем бессмертия и 500 монет
+  milestone-treasury: 2 500 монет и 4 Алмазных блока
+  milestone-netherite: 2 Незеритовых слитка, 16 Золотых яблок и 1 000 монет
+  milestone-shulker: Шалкеровый ящик, Тотем бессмертия и 1 500 монет
+  milestone-enchanted-apple: 2 Зачарованных золотых яблока и 2 000 монет
+  finale-grand-chest: Маяк, 4 Незеритовых слитка, 3 Чар. яблока и 10 000 монет
+  finale-elytra-kit: Элитры, 64 Фейерверка, 2 Тотема и 7 500 монет
+  finale-royal-fortune: Незеритовый блок, 4 Чар. яблока и 20 000 монет
 
 format:
   currency: '{amount} монет'
