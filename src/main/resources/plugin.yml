@@ -1,0 +1,30 @@
+name: GornaAdvent
+version: '${project.version}'
+main: pluginsfix.gornaadvent.GornaAdvent
+api-version: '1.21'
+author: pluginsfix
+description: 30-day advent calendar with weighted random gifts, Base64 heads, and SQL persistence
+folia-supported: true
+softdepend:
+  - Vault
+  - PlaceholderAPI
+
+commands:
+  advent:
+    description: Open the 30-day advent calendar and claim daily gifts
+    aliases:
+      - calendar
+      - gifts
+      - gornaadvent
+    permission: gornaadvent.use
+
+permissions:
+  gornaadvent.use:
+    description: Access to the advent calendar and daily gifts
+    default: true
+  gornaadvent.admin.reload:
+    description: Reload GornaAdvent configuration and messages
+    default: op
+  gornaadvent.admin.reset:
+    description: Reset a player advent calendar progress
+    default: op

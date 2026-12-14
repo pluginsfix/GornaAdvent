@@ -1,0 +1,200 @@
+config-version: 1
+
+debug-logging: false
+
+storage:
+  type: sqlite
+  sqlite-file: advent.db
+  mysql:
+    host: localhost
+    port: 3306
+    database: gornaadvent
+    username: root
+    password: change_me
+    pool-size: 6
+    connect-timeout-millis: 5000
+    use-ssl: false
+
+calendar:
+  mode: PERSONAL_STREAK
+  total-days: 30
+  season-start-date: '2026-12-01'
+  timezone: Europe/Moscow
+  allow-missed-claim: false
+  milestone-days:
+    - 7
+    - 14
+    - 21
+    - 28
+  finale-day: 30
+  join-reminder-enabled: true
+  click-debounce-millis: 200
+
+gui:
+  filler-material: BLACK_STAINED_GLASS_PANE
+  accent-filler-material: YELLOW_STAINED_GLASS_PANE
+
+rewards:
+  normal:
+    coins-small:
+      icon: GOLD_INGOT
+      rarity: COMMON
+      weight: 32
+      money: 2500.0
+      broadcast: false
+      items: []
+      commands: []
+    diamond-pouch:
+      icon: DIAMOND
+      rarity: COMMON
+      weight: 26
+      money: 0.0
+      broadcast: false
+      items:
+        - material: DIAMOND
+          amount: 12
+      commands: []
+    golden-apples:
+      icon: GOLDEN_APPLE
+      rarity: COMMON
+      weight: 24
+      money: 0.0
+      broadcast: false
+      items:
+        - material: GOLDEN_APPLE
+          amount: 8
+      commands: []
+    xp-bundle:
+      icon: EXPERIENCE_BOTTLE
+      rarity: RARE
+      weight: 18
+      money: 1000.0
+      broadcast: false
+      items:
+        - material: EXPERIENCE_BOTTLE
+          amount: 32
+      commands: []
+    coins-medium:
+      icon: GOLD_BLOCK
+      rarity: RARE
+      weight: 16
+      money: 7500.0
+      broadcast: false
+      items: []
+      commands: []
+    emerald-stash:
+      icon: EMERALD
+      rarity: RARE
+      weight: 14
+      money: 0.0
+      broadcast: false
+      items:
+        - material: EMERALD_BLOCK
+          amount: 6
+      commands: []
+    netherite-scraps:
+      icon: NETHERITE_SCRAP
+      rarity: EPIC
+      weight: 8
+      money: 2500.0
+      broadcast: false
+      items:
+        - material: NETHERITE_SCRAP
+          amount: 4
+      commands: []
+    totem-gift:
+      icon: TOTEM_OF_UNDYING
+      rarity: LEGENDARY
+      weight: 4
+      money: 5000.0
+      broadcast: true
+      items:
+        - material: TOTEM_OF_UNDYING
+          amount: 1
+      commands: []
+  milestone:
+    milestone-treasury:
+      icon: NETHER_STAR
+      rarity: EPIC
+      weight: 35
+      money: 25000.0
+      broadcast: false
+      items:
+        - material: DIAMOND_BLOCK
+          amount: 4
+      commands: []
+    milestone-netherite:
+      icon: NETHERITE_INGOT
+      rarity: EPIC
+      weight: 30
+      money: 10000.0
+      broadcast: false
+      items:
+        - material: NETHERITE_INGOT
+          amount: 2
+        - material: GOLDEN_APPLE
+          amount: 16
+      commands: []
+    milestone-shulker:
+      icon: SHULKER_BOX
+      rarity: LEGENDARY
+      weight: 20
+      money: 15000.0
+      broadcast: true
+      items:
+        - material: SHULKER_BOX
+          amount: 1
+        - material: TOTEM_OF_UNDYING
+          amount: 1
+      commands: []
+    milestone-enchanted-apple:
+      icon: ENCHANTED_GOLDEN_APPLE
+      rarity: LEGENDARY
+      weight: 15
+      money: 20000.0
+      broadcast: true
+      items:
+        - material: ENCHANTED_GOLDEN_APPLE
+          amount: 2
+      commands: []
+  finale:
+    finale-grand-chest:
+      icon: BEACON
+      rarity: LEGENDARY
+      weight: 45
+      money: 100000.0
+      broadcast: true
+      items:
+        - material: BEACON
+          amount: 1
+        - material: NETHERITE_INGOT
+          amount: 4
+        - material: ENCHANTED_GOLDEN_APPLE
+          amount: 3
+      commands: []
+    finale-elytra-kit:
+      icon: ELYTRA
+      rarity: LEGENDARY
+      weight: 35
+      money: 75000.0
+      broadcast: true
+      items:
+        - material: ELYTRA
+          amount: 1
+        - material: FIREWORK_ROCKET
+          amount: 64
+        - material: TOTEM_OF_UNDYING
+          amount: 2
+      commands: []
+    finale-royal-fortune:
+      icon: NETHERITE_BLOCK
+      rarity: LEGENDARY
+      weight: 20
+      money: 200000.0
+      broadcast: true
+      items:
+        - material: NETHERITE_BLOCK
+          amount: 1
+        - material: ENCHANTED_GOLDEN_APPLE
+          amount: 4
+      commands: []

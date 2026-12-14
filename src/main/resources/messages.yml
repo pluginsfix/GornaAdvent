@@ -1,0 +1,227 @@
+messages-version: 1
+
+messages:
+  no-permission:
+    - '[message] &#FB8808▶ &fНедостаточно прав для использования этой команды.'
+    - '[sound] BLOCK_ANVIL_LAND'
+
+  player-only:
+    - '[message] &#FB8808▶ &fЭта команда доступна только игрокам.'
+
+  reloaded:
+    - '[message] &#FFFF00◆ &fКонфигурация и награды адвент-календаря перезагружены.'
+    - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP'
+
+  storage-unavailable:
+    - '[message] &#FB8808▶ &fБаза данных календаря временно недоступна. Попробуйте позже.'
+    - '[sound] BLOCK_ANVIL_LAND'
+
+  inventory-full:
+    - '[message] &#FB8808▶ &fОсвободите минимум &#FFFF00{slots} &fсл. в инвентаре перед открытием подарка.'
+    - '[sound] BLOCK_ANVIL_LAND'
+
+  day-already-claimed:
+    - '[message] &#FB8808▶ &fВы уже открыли подарок за &#FFFF00День {day}&f.'
+    - '[sound] ENTITY_VILLAGER_NO'
+
+  day-locked:
+    - '[message] &#FB8808▶ &fПодарок за &#FFFF00День {day} &fещё закрыт. Откроется через: &#FFFF00{time}&f.'
+    - '[sound] ENTITY_VILLAGER_NO'
+
+  day-missed:
+    - '[message] &#FB8808▶ &fПодарок за &#FFFF00День {day} &fбыл пропущен и больше недоступен.'
+    - '[sound] BLOCK_ANVIL_LAND'
+
+  claim-previous-first:
+    - '[message] &#FB8808▶ &fСначала откройте доступный подарок за &#FFFF00День {next_day}&f.'
+    - '[sound] ENTITY_VILLAGER_NO'
+
+  gift-claimed:
+    - '[message] &#FFFF00▶ &fВы открыли подарок за &#FFFF00День {day} &fиз 30!'
+    - '[message] &#FFFF00◆ &fНаграда: &#FFFF00{reward}'
+    - '[message] &#FFFF00◆ &fРедкость: &#FB8808{rarity}'
+    - '[actionbar] &#FFFF00◆ &fПодарок Дня {day}: &#FFFF00{reward}'
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+
+  gift-broadcast:
+    - '[message] &#FFFF00◆ &fИгрок &#FFFF00{player} &fоткрыл подарок за &#FFFF00День {day} &fи получил &#FB8808{rarity} &fнаграду: &#FFFF00{reward}&f!'
+
+  join-gift-available:
+    - '[message] &#FFFF00◆ &fВас ждёт ежедневный подарок в адвент-календаре (&#FFFF00День {day}&f). Введите &#FFFF00/advent&f.'
+    - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP'
+
+  reset-usage:
+    - '[message] &#FB8808▶ &fИспользование: &#FFFF00/advent reset <игрок>'
+
+  player-not-found:
+    - '[message] &#FB8808▶ &fИгрок &#FFFF00{player} &fне найден.'
+    - '[sound] ENTITY_VILLAGER_NO'
+
+  player-reset-done:
+    - '[message] &#FFFF00◆ &fПрогресс адвент-календаря игрока &#FFFF00{player} &fполностью сброшен.'
+    - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP'
+
+  help:
+    - '[message] &#FFFF00▶ &fКоманды адвент-календаря:'
+    - '[message] &#FFFF00◆ &f/advent — открыть календарь подарков на 30 дней'
+    - '[message] &#FFFF00◆ &f/advent rewards — посмотреть все случайные награды и шансы'
+    - '[message] &#FFFF00◆ &f/advent reset <игрок> — сбросить прогресс игрока'
+    - '[message] &#FFFF00◆ &f/advent reload — перезагрузить конфигурацию'
+
+rarities:
+  COMMON: Обычная
+  RARE: Редкая
+  EPIC: Эпическая
+  LEGENDARY: Легендарная
+
+rewards-names:
+  coins-small: Мешочек на 2 500 монет
+  diamond-pouch: 12 Алмазов
+  golden-apples: 8 Золотых яблок
+  xp-bundle: 32 Пузырька опыта и 1 000 монет
+  coins-medium: Казна на 7 500 монет
+  emerald-stash: 6 Изумрудных блоков
+  netherite-scraps: 4 Незеритовых лома и 2 500 монет
+  totem-gift: Тотем бессмертия и 5 000 монет
+  milestone-treasury: 25 000 монет и 4 Алмазных блока
+  milestone-netherite: 2 Незеритовых слитка, 16 Золотых яблок и 10 000 монет
+  milestone-shulker: Шалкеровый ящик, Тотем бессмертия и 15 000 монет
+  milestone-enchanted-apple: 2 Зачарованных золотых яблока и 20 000 монет
+  finale-grand-chest: Маяк, 4 Незеритовых слитка, 3 Чар. яблока и 100 000 монет
+  finale-elytra-kit: Элитры, 64 Фейерверка, 2 Тотема и 75 000 монет
+  finale-royal-fortune: Незеритовый блок, 4 Чар. яблока и 200 000 монет
+
+format:
+  currency: '{amount} монет'
+  time-days-hours: '{days} д. {hours} ч.'
+  time-hours-minutes: '{hours} ч. {minutes} мин.'
+  time-minutes-seconds: '{minutes} мин. {seconds} с.'
+  time-seconds: '{seconds} с.'
+  ready-now: Доступно сейчас
+  all-completed: Все 30 дней открыты
+  date-pattern: dd.MM.yyyy HH:mm
+
+gui:
+  sounds:
+    switch: UI_BUTTON_CLICK
+
+  titles:
+    calendar: '&#FFFF00▶ &fАдвент-календарь (&#FFFF00{claimed}/30&f)'
+    rewards: '&#FFFF00▶ &fВозможные награды (&#FFFF00{pool}&f)'
+
+  pools:
+    NORMAL: Обычные дни
+    MILESTONE: Особые дни (7, 14, 21, 28)
+    FINALE: Финал (День 30)
+
+  day-available:
+    name: '&#FFFF00▶ &fДень {day} — Подарок готов'
+    lore:
+      - ''
+      - '&#FFFF00◆ &fТип подарка: &#FFFF00{pool}'
+      - '&#FFFF00◆ &fВнутри скрыта случайная награда'
+      - ''
+      - '&#FFFF00▶ &fНажмите, чтобы открыть подарок!'
+
+  day-available-special:
+    name: '&#FB8808▶ &fДень {day} — Особый подарок'
+    lore:
+      - ''
+      - '&#FFFF00◆ &fТип подарка: &#FB8808{pool}'
+      - '&#FFFF00◆ &fПовышенный шанс редкой награды!'
+      - ''
+      - '&#FB8808▶ &fНажмите, чтобы открыть особый подарок!'
+
+  day-claimed:
+    name: '&#FFFF00◆ &fДень {day} — Получено'
+    lore:
+      - ''
+      - '&#FFFF00◆ &fВыпавшая награда: &#FFFF00{reward}'
+      - '&#FFFF00◆ &fДата получения: &#FFFF00{date}'
+      - ''
+      - '&#FFFF00◆ &fПодарок за этот день уже открыт'
+
+  day-locked:
+    name: '&#FB8808▶ &fДень {day} — Закрыто'
+    lore:
+      - ''
+      - '&#FFFF00◆ &fТип подарка: &#FFFF00{pool}'
+      - '&#FFFF00◆ &fОткроется через: &#FFFF00{time}'
+      - ''
+      - '&#FB8808▶ &fВозвращайтесь позже!'
+
+  day-missed:
+    name: '&#FB8808▶ &fДень {day} — Пропущено'
+    lore:
+      - ''
+      - '&#FB8808▶ &fВремя получения этого подарка истекло'
+      - ''
+
+  reward-preview-entry:
+    name: '&#FFFF00▶ &f{reward}'
+    lore:
+      - ''
+      - '&#FFFF00◆ &fРедкость: &#FB8808{rarity}'
+      - '&#FFFF00◆ &fШанс выпадения: &#FFFF00{chance}%'
+      - '&#FFFF00◆ &fДенежный бонус: &#FFFF00{money}'
+      - ''
+
+  buttons:
+    gift-normal-available:
+      material: PLAYER_HEAD
+      head-base64: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmUxMGFjOTk5NzAzYzczNWJmN2JhNmRhNjNmOTg0MmQ0MTVjNWJkZTA3YTc0MmY5NmYzMDYwZTExY2NmYTZjNiJ9fX0=
+
+    gift-special-available:
+      material: PLAYER_HEAD
+      head-base64: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDA3YzBkMzRmOTA1NDhhYmY5NDA0MGU1MTY3YzFlMDdjMzQyN2I5MjBmNjY2ODBkNzM1NmUyM2UxMWMxYTc3ZiJ9fX0=
+
+    gift-claimed:
+      material: PLAYER_HEAD
+      head-base64: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTkyZTMxZmZiNTljOTBhYjA4ZmM5ZGMxZmUyNjgwMjAzNWEzYTQ3YzQyZmVlNjM0MjNiY2RiNDI2MmVjYjliNiJ9fX0=
+
+    gift-locked:
+      material: PLAYER_HEAD
+      head-base64: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTg4YTE1OWU3NWRjNjI1ODA1MzkzYmY2Yzc1ODcwZGI5YTU5YTRiMTZlNTRkODFhNTQ4NzUwZjhjNmM5OTU5OSJ9fX0=
+
+    gift-missed:
+      material: PLAYER_HEAD
+      head-base64: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmViNTg4YjIxYTZmOThhZDFmZjRlMDg1YzU1MmRjYjA1MGVmYzljYWI0MjdmNDYwNDhmMThmYzgwMzQ3NWY3In19fQ==
+
+    progress-info:
+      material: PLAYER_HEAD
+      head-base64: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTMyMjlmODUyNTcyNjY4NGZiMDIyN2RhZDc2MjFmMDVmMGI4YjVkNThhODY5M2ZkMGVhMDY4ODM0OWYxZDUzYyJ9fX0=
+      name: '&#FFFF00▶ &fВаш прогресс календаря'
+      lore:
+        - ''
+        - '&#FFFF00◆ &fОткрыто подарков: &#FFFF00{claimed}&f/&#FFFF00{total}'
+        - '&#FFFF00◆ &fСледующий подарок: &#FFFF00{next_time}'
+        - ''
+        - '&#FFFF00◆ &fОсобые награды: &#FB8808Дни 7, 14, 21, 28 и 30'
+        - ''
+
+    rewards-preview:
+      material: PLAYER_HEAD
+      head-base64: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTViYTgwNGI3YWU5MmM2NWIyZjQxZDE4YmU4OTlhM2JkMTM5NzcyZTNlM2M4MWMyZmM4YWRkYmIyNzUzNjk1MiJ9fX0=
+      name: '&#FFFF00▶ &fСписок возможных наград'
+      lore:
+        - ''
+        - '&#FFFF00◆ &fПосмотрите все случайные подарки'
+        - '&#FFFF00◆ &fи точные шансы их выпадения'
+        - ''
+        - '&#FFFF00▶ &fНажмите, чтобы открыть список наград'
+
+    pool-switcher:
+      material: PLAYER_HEAD
+      head-base64: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTNlOTdmYWI0NzUzYjc1YmE1YjBjMDM4YmVkMzc3YjE2MmJhMjhiN2E1ZTI5MGFiZmQwMThhNTU4MWFjNTM4OCJ9fX0=
+      name: '&#FFFF00▶ &fКатегория наград: &#FFFF00{pool}'
+      lore:
+        - ''
+        - '&#FFFF00▶ &fЛКМ — переключить набор наград'
+
+    back-to-calendar:
+      material: PLAYER_HEAD
+      head-base64: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmViNTg4YjIxYTZmOThhZDFmZjRlMDg1YzU1MmRjYjA1MGVmYzljYWI0MjdmNDYwNDhmMThmYzgwMzQ3NWY3In19fQ==
+      name: '&#FFFF00▶ &fВернуться в календарь'
+      lore:
+        - ''
+        - '&#FFFF00▶ &fНажмите для возврата к 30 дням'
